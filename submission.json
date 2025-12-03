@@ -1,0 +1,115 @@
+{
+  "type": "repo",
+  "metadata": {
+    "name": "OkarFabianTheWise/sprinten",
+    "description": "Design agency",
+    "stars": 0,
+    "forks": 0,
+    "language": "TypeScript",
+    "sizeKB": 2372,
+    "archived": false,
+    "disabled": false
+  },
+  "files": [
+    {
+      "path": ".eslintrc.json",
+      "size": 202,
+      "sha": "afa6190658ba8bb9ac1019f19a1ccefac6aee9cc"
+    },
+    {
+      "path": ".gitignore",
+      "size": 197,
+      "sha": "6a4d0d30d86e946033b57f84534710bf0e7a3618"
+    },
+    {
+      "path": ".prettierrc",
+      "size": 116,
+      "sha": "18dc3da0578da468247a906d964eee9bcd3a5c5c"
+    },
+    {
+      "path": "next-env.d.ts",
+      "size": 233,
+      "sha": "4eb833e381767aa48606c0cd779ab3dacf46bda2"
+    },
+    {
+      "path": "next.config.mjs",
+      "size": 196,
+      "sha": "1bd5d184192908bde8946914c6b807b9d867129a"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 214928,
+      "sha": "a3571a09cd37841a055665ef1d68edb6cce49b0e"
+    },
+    {
+      "path": "package.json",
+      "size": 889,
+      "sha": "716e6850989c2415823d740c78abd159ef74bd03"
+    },
+    {
+      "path": "postcss.config.js",
+      "size": 82,
+      "sha": "33ad091d26d8a9dc95ebdf616e217d985ec215b8"
+    },
+    {
+      "path": "src/app/fonts.ts",
+      "size": 498,
+      "sha": "067e81ae2d2662de581393f85a381c4bf92175a2"
+    },
+    {
+      "path": "src/app/fonts/PolySansTrial-NeutralWide.otf",
+      "size": 9412,
+      "sha": "59f8614401ade46f53ec24b4a109ce983934865d"
+    },
+    {
+      "path": "src/app/globals.css",
+      "size": 2339,
+      "sha": "e5c07942e9a8d894e4c59a8b37513e3fc80b7315"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "size": 1141,
+      "sha": "edaae7ebec6d75e9c4cc89a9071a8f0d1c856a09"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "size": 525,
+      "sha": "bd27d9c85316aab9809049e35ffd3f829ef1763a"
+    },
+    {
+      "path": "src/components/Header.tsx",
+      "size": 1565,
+      "sha": "07a34f034425dbf2e6a592f55231f1dfa41a2333"
+    },
+    {
+      "path": "src/components/sections.tsx",
+      "size": 42509,
+      "sha": "30f69af9ea6587e4c037ca8248f30e96d7d36120"
+    },
+    {
+      "path": "src/components/services.tsx",
+      "size": 5564,
+      "sha": "8badfa7adafc69cb58b277c2f6125d8111673d65"
+    },
+    {
+      "path": "src/data/content.ts",
+      "size": 3779,
+      "sha": "828209781271e906ce0437c399ef365a178ce996"
+    },
+    {
+      "path": "src/styles/globals.css",
+      "size": 334,
+      "sha": "f627c8ebdf8f0a78c8681a02475bb475e869dbce"
+    },
+    {
+      "path": "tailwind.config.js",
+      "size": 1492,
+      "sha": "1c5952c40b124df3d84fc2cc39b0eb8530bfb7a3"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 755,
+      "sha": "d41daf29563d05be93f344902e2d6fb257ee49ec"
+    }
+  ]
+}

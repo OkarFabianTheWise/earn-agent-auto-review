@@ -1,0 +1,15 @@
+node_modules/
+dist/
+build/
+.next/
+out/
+public/
+target/
+.git/
+.env
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
+*.tsbuildinfo

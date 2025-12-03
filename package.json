@@ -1,0 +1,27 @@
+{
+  "name": "earn-reviewer",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "fetch": "tsx src/scripts/fetchRepoCLI.ts"
+  },
+  "keywords": [],
+  "author": "Orkar Fabian The Wise",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "openai": "^6.9.1",
+    "path": "^0.12.7",
+    "dotenv": "^16.3.1"
+  },
+  "description": ""
+}
